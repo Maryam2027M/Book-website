@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" id="main-html"dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Haven|online library</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatik.com"crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=poppins:wght@300;400;600&family=Vazirmatn:wght@400;700&disply=swap"rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css"
+</head>
+<body>
+
+
+
+    <nav class="navbar">
+        <div class="logo">Book<span>Haven</span></div>
+
+        <button class="hamburger" id="hamburger-btn">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home" data-en="Home" data-fa="خانه">Home</a></li>
+            <li><a href="#books" data-en="library" data-fa="کتابخانه">library</a></li>
+            <li><a href="#about" data-en="About" data-fa="درباره ما">About</a></li>
+            <li>
+                <button class="lang-bth" id="lang-toggle" data-en="فارسی" data-fa="English">فارسی</button>
+            </li>
+        </ul>
+    </nav>
+
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 data-en="Discover World Within pages" data-fa="دنیایی در میان صفحات را کشف کنید">
+                Discover World Within pages
+            </h1>
+            <p data-en="your journey through literature starts here." data-fa="سفر شما در ادبیات از اینجا شروع میشود.">
+                your journey through listeratre starts here
+            </p>
+            <button class="cta-btn" onclick="showAlert()" data-en="Explore Now" data-fa="همین حالا کاوش کنید"
+                Explore Now
+            </button>
+        </div>
+    </header>
+
+
+    <section id="books" class="book-section">
+        <h2 class="section-title" data-en="Featured Books" data-fa="کتاب های ویژه">Featured Books</h2>
+
+        <div class="book-grid">
+
+            <div class="book-card" onclick="bookAlert('The Midnight library')">
+                <div class="book-img" style="background-image: url('images/book1.jpg');"></div>
+                <div class="book-info">
+                    <h3 data-en="The Midnight library" data-fa="کتابخانه نیمه شب">The Midnight library</h3>
+                    <p class="author" data-en="Matt Haig" data-fa="مت هیگ">Matt Haig</p>
+                    <p class="price">$15.99</p>
+                </div>
+            </div>
+
+
+            <div class="book-card" onclick="bookAlert('Atomic Habits')">
+                <div class="book-img" style="background-image: url('images/book2.jpg');"></div>
+                <div class="book-info">
+                    <h3 data-en="Atomic Habits" data-fa="عادت های اتمی">Atomic Habits</h3>
+                    <p class="author" data-en="James Clear" data-fa="جیمز کلیر">James Clear</p>
+                    <p class="price">$12.50</p>
+                </div>
+            </div>
+
+
+            <div class="book-card" onclick="bookAlert('Educated')">
+                <div class="book-img" style="background-image: url('images/book3.jpg');"></div>
+                <div class="book-info">
+                    <h3 data-en="Educated" data-fa="تحصیل کرده">Educated</h3>
+                    <p class="author" data-en="Tara Westover" data-fa="تارا وستوور">Tara Westover</p>
+                    <p class="price">$14.00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        
+    <script src="script.js"></script>
+</body>
+</html>
